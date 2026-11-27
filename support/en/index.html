@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LanAnalyser – Support</title>
+<link rel="stylesheet" href="../../privacy/style.css">
+</head>
+<body>
+<main>
+<p class="lang"><a href="../de/">Deutsch</a> · <strong>English</strong> · <a href="../fr/">Français</a></p>
+<h1>LanAnalyser – Support</h1>
+<p>LanAnalyser is a network scanner for the Mac. It finds the devices on your local network and shows their name, vendor, model, system and open ports.</p>
+
+<h2>Contact</h2>
+<p>Please send questions, bugs and requests to <a href="mailto:support@hexelo.de">support@hexelo.de</a>.
+It helps to include your macOS version, the app version and a short description of what you expected and what happened.</p>
+
+<h2>Frequently asked questions</h2>
+
+<h3>The app finds no devices or says it has no access</h3>
+<p>On the first scan, macOS asks whether LanAnalyser may access the local network. If you declined, the app shows an
+<em>Open System Settings</em> button at the bottom. Turn on LanAnalyser under <em>Privacy &amp; Security › Local Network</em> there and scan again.</p>
+
+<h3>A device is missing from the list</h3>
+<ul>
+<li>The device is off or asleep. Many devices do not answer while asleep.</li>
+<li>The device is on another network, for example the guest Wi-Fi. Guest networks often keep devices apart from each other.</li>
+<li>The device is in another address range. Add the range in the network picker under <em>Add range</em>,
+for example <code>192.168.2.0/24</code> or <code>192.168.2.10 - 192.168.2.50</code>.</li>
+<li>On routed networks (for example over VPN), only devices that answer ping appear.</li>
+</ul>
+
+<h3>Why are some devices grey?</h3>
+<p>Grey devices were there in an earlier scan but not in the last one, or they do not answer ping right now. They stay in the list for 7 days and keep their name and note.
+When a device comes back, it is shown normally again. To remove all remembered devices, choose <em>Scan › Delete known devices …</em>.</p>
+
+<h3>Vendor, model or system is missing</h3>
+<p>The app reads these details from what a device itself announces on the network. If a device reveals nothing, the field stays empty instead of being guessed.
+You can enter the name and device type yourself.</p>
+
+<h3>What data does the app collect?</h3>
+<p>None. What the app learns about your network stays on your Mac. The details are in the <a href="../../privacy/en/">privacy policy</a>.</p>
+</main>
+</body>
+</html>
